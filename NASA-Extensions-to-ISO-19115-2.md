@@ -23,4 +23,6 @@ MI_Event has an identifier, three codes (trigger, context, and sequence), and a 
 
 The sensor events we are trying to include are generally (?) unplanned, need some explanation, and are associated with a platform, instrument or sensor.
 
+These kinds of events can be important for platforms, instruments, and sensors. Perhaps the name **MI_InstrumentationEvent** would be more appropriate.
+
 ![](https://github.com/ISO-TC211/19115-2Revision/blob/master/MI_SensorEventList.png)
