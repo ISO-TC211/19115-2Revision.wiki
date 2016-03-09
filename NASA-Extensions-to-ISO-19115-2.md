@@ -26,3 +26,7 @@ The sensor events we are trying to include are generally (?) unplanned, need som
 These kinds of events can be important for platforms, instruments, and sensors. Perhaps the name **MI_InstrumentationEvent** would be more appropriate.
 
 ![](https://github.com/ISO-TC211/19115-2Revision/blob/master/MI_SensorEventList.png)
+
+Third draft: the names of the classes were generalized and a couple of codes were added in response to request from Australia (Kate Roberts).
+
+![](https://github.com/ISO-TC211/19115-2Revision/blob/master/InstrumentationEventV3.png)
